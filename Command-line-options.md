@@ -52,7 +52,7 @@ Displays all available commands and their syntax
   --checkSignature&nbsp;&nbsp;&nbsp;&nbsp;Check a signature<br>
 
 ## `--debug` and `--debug:full`
-Soon!
+See the [Debugging](https://github.com/MarkusJx/autobet/wiki/Debugging) page for further information.
 
 ## `--headless`
 Starts the program without the user interface and shows logging information in the console
