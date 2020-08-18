@@ -58,7 +58,7 @@ Set a position for the 'increase bet' button in pixels starting from the right s
 `Autobet.exe --set-custom-betting-pos 1500` to set the position to 1500
 
 ## `--set-betting-pos-template <gameWidth, pos>...` (currently not working)
-Set the position of the 'increase bet' button for different game resolutions. Must be combined with `--save-settings` to save the settings to your computer, rather than discarding them at program termination.
+Set the position of the 'increase bet' button for different game resolutions. Must be combined with [`--save-settings`](#--save-settings) to save the settings to your computer, rather than discarding them at program termination.
 ### Arguments
 * `gameWidth`: the width of your game window, e.g. 1920.
 * `pos`: the position of the 'increase bet' button in pixels starting from the left of the game window.
@@ -69,11 +69,11 @@ Set the position of the 'increase bet' button for different game resolutions. Mu
 #### The command can also take more arguments to set these values for multiple resolutions:
 `Autobet.exe --set-betting-pos-template 1920 1500 2560 2000` to set the position of the button to 1500 when the games width is 1920 pixels and set the position to 2000 when the games width is 2560 pixels.
 
-#### To store the settings so they will be always applied at program startup, combine with the `--save-settings` option. All newly set settings will be stored, plus any older setting, not overwritten by this command will also be stored:
+#### To store the settings so they will be always applied at program startup, combine with the [`--save-settings`](#--save-settings) option. All newly set settings will be stored, plus any older setting, not overwritten by this command will also be stored:
 `Autobet.exe --set-betting-pos-template 1920 1500 --save-settings` to set the position of the button to 1500 when the games width is 1920 pixels and save it to your hard drive.
 
 ## `--time-sleep <time>`
-Set the time to sleep between the bets. Increase when some races take longer, so the program is unable to start a new one (for example when the 'transaction pending' message comes up and takes longer than usual on your machine/internet connection), decrease to start bets slightly earlier and save some time (not actually recommended). Default is 36 seconds. Combine with `--save-settings` to not discard this setting at program termination.
+Set the time to sleep between the bets. Increase when some races take longer, so the program is unable to start a new one (for example when the 'transaction pending' message comes up and takes longer than usual on your machine/internet connection), decrease to start bets slightly earlier and save some time (not actually recommended). Default is 36 seconds. Combine with [`--save-settings`](#--save-settings) to not discard this setting at program termination.
 ### Arguments
 * `time`: The time a race takes to finish (usually worst-case scenario, to not waste time not placing bets) in seconds, default is 36.
 ### Usage (examples)
@@ -81,7 +81,7 @@ Set the time to sleep between the bets. Increase when some races take longer, so
 * `Autobet.exe --time-sleep 36 --save-settings` to set the time a race takes to 36 seconds and save this value.
 
 ## `--clicks <numClicks>`
-Set the number of clicks it takes to place a max bet. Use only when not $10000 are placed, when a bet is placed. May be useful on devices with lower fps, on these a higher click count is required. Combine with `--save-settings` to not discard this setting at program termination.
+Set the number of clicks it takes to place a max bet. Use only when not $10000 are placed, when a bet is placed. May be useful on devices with lower fps, on these a higher click count is required. Combine with [`--save-settings`](#--save-settings) to not discard this setting at program termination.
 ### Arguments
 * `numClicks`: a number of clicks to place a bet. The default is 31. The number given may not represent an actual number of clicks, due to synchronization issues when the game is running at lower fps, using a higher number than the actual number of clicks required is recommended.
 ### Usage (examples)
