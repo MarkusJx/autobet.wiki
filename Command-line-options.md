@@ -76,7 +76,7 @@ Set a position for the 'increase bet' button in pixels starting from the right s
 ### Usage (example)
 `Autobet.exe --set-custom-betting-pos 1500` to set the position to 1500
 
-## `--set-betting-pos-template <gameWidth, pos>...` (currently not working)
+## `--set-betting-pos-template <gameWidth, pos>...`
 Set the position of the 'increase bet' button for different game resolutions. Must be combined with [`--save-settings`](#--save-settings) to save the settings to your computer, rather than discarding them at program termination.
 ### Arguments
 * `gameWidth`: the width of your game window, e.g. 1920.
