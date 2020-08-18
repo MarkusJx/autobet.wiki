@@ -2,7 +2,7 @@ When creating an issue, a log file may help. In its default state, the program w
 
 ## Debugging using `--debug`
 When starting the program with the `--debug` option, all logging information will be stored in a log file in the programs directory.
-The file is called `out.log` and will be stored in `C:\Users\{YourUserName}\AppData\Local\Programs\GTA Online Autobet`. The logging information will also be logged in the console.
+The file is called `out.log` and will be stored in `C:\Users\{YourUserName}\AppData\Local\Programs\GTA Online Autobet`. The logging information will also be logged in the console. When using this option at different program starts, the new logging data will be appended to the log file.
 
 It will start like this:
 > [23-05-2020 17:36:22] [utils.cpp:140] [DEBUG] Made process DPI aware<br>
