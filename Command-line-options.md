@@ -5,7 +5,7 @@ Table of contents
 
 <!--ts-->
    * [--help](#--help)
-   * [--debug and --debug:full](--debug-and---debugfull)
+   * [--debug and --debug:full](#--debug-and---debugfull)
    * [--headless](#--headless)
    * [--no-web-server](#--no-web-server)
    * [--show-cmd](#--show-cmd)
