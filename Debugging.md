@@ -20,7 +20,7 @@ When starting the program with the `--debug:full` option a zip file called `auto
 ## Just log to the console
 If you don't want to create a log file you can also use the `--show-cmd` option to log to the console and see what the program is doing.
 
-## IMPORTANT NOTICE
+## GENERAL IMPORTANT NOTICE
 **When submitting any files or data, make sure to always delete personal data from these files, or in case of the screenshots created by `--debug:full`, delete screenshots containing personal data.**
 
 **You are the only one responsible for not sending in any personal data publicly visible on the internet.**
