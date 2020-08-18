@@ -10,4 +10,5 @@
 
 BTW, this script does **not** use any glitches or inject code into the game. Just plain taking-over-your-mouse-action.
 
-**[Demonstration video](https://youtu.be/SwZiqhdOwnQ)** if there is something not clear by now
+### Demonstration Video
+[![Demonstration Video](https://img.youtube.com/vi/SwZiqhdOwnQ/0.jpg)](https://www.youtube.com/watch?v=SwZiqhdOwnQ)
