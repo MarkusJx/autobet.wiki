@@ -1,5 +1,24 @@
 Autobet includes several command-line options described in here.
 
+Table of contents
+=================
+
+<!--ts-->
+   * [--help](#--help)
+   * [--debug and --debug:full](--debug-and---debugfull)
+   * [--headless](#--headless)
+   * [--no-web-server](#--no-web-server)
+   * [--show-cmd](#--show-cmd)
+   * [--set-custom-betting-pos](#--set-custom-betting-pos-pos)
+   * [--set-betting-pos-template](#--set-betting-pos-template-gamewidth-pos-currently-not-working)
+   * [--time-sleep](#--time-sleep-time)
+   * [--clicks](#--clicks-numclicks)
+   * [--run-configurator](#--run-configurator)
+   * [--store-config-json](#--store-config-json)
+   * [--load-config-json](#--load-config-json)
+   * [--save-settings](#--save-settings)
+<!--te-->
+
 ## `--help`
 Displays all available commands and their syntax
 ### Usage
