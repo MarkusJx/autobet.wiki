@@ -1,3 +1,5 @@
+**NOTE: Command-line options are removed as of version 1.2.0, debugging can now be conveniently accessed from the UI.**
+
 When creating an issue, a log file may help. In its default state, the program will not store any logs on your computer, to not create unnecessary hard drive writes. In order to save log files you must use command-line options.
 
 ## Debugging using `--debug`
