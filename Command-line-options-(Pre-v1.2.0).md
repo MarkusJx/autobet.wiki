@@ -1,3 +1,5 @@
+**NOTE: These options are deprecated as of version 1.2.0, as they have moved [into the UI](https://github.com/MarkusJx/autobet/releases/tag/1.2.0).**
+
 Autobet includes several command-line options described in here.
 
 Table of contents
