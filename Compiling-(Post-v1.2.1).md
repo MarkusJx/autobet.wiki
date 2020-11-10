@@ -14,7 +14,7 @@
 (run ``choco install -y boost-msvc-14.1 --version 1.67.0`` in an elevated cmd) version >= 1.67.0
 
 ## Clone
-* Clone autobet: ``https://github.com/MarkusJx/autobet``
+* Clone autobet: ``git clone https://github.com/MarkusJx/autobet``
 * Change into autobet ``cd autobet``
 
 ## Build steps
