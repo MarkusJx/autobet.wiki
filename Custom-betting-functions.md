@@ -56,6 +56,7 @@ function run() {
             lowest = odds[i];
         }
     }
+
     // If the odds contain evens, this is the lowest
     if (containsEvens) {
         lowest = "evens";
