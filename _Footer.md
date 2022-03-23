@@ -1,1 +1,1 @@
-Autobet. © MarkusJx 2021. Licensed under the [MIT License](https://github.com/MarkusJx/autobet/blob/master/LICENSE).
+Autobet. © MarkusJx 2022. Licensed under the [MIT License](https://github.com/MarkusJx/autobet/blob/master/LICENSE).
