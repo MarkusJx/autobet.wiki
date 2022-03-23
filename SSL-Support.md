@@ -1,3 +1,5 @@
+***This feature requires autobet version 1.4.0***
+
 As of version 1.4.0, autobet supports SSL for the web user interface.
 Enabling SSL is required, if you want to receive Desktop/Mobile Notifications from autobet.
 To learn more about Notification support, check out the wiki page on [Notifications](TODO).
