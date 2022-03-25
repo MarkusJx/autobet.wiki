@@ -6,20 +6,21 @@ To learn more about Notification support, check out the wiki page on [Notificati
 
 ## Enabling SSL
 1. Start off by stopping the web server or closing autobet.
-2. In order to enable SSL for the web server, place your SSL private key in a file named ``ssl_private.pem``
+2. Obtain a SSL Certificate. If you don't currently have a certificate, check out the [section on generating SSL Cerificates](#Create-SSL-Certificates).
+3. In order to enable SSL for the web server, place your SSL private key in a file named ``ssl_private.pem``
 and your certificate in a file named ``ssl_public.pem`` in ``$YOUR_DOCUMENTS_FOLDER/autobet``.
-Please note that the private key **must not be encrypted** for this to work. If you don't currently have a certificate, check out the [section on generating SSL Cerificates](#Create-SSL-Certificates)
+Please note that the private key **must not be encrypted** for this to work.
 The contents of the config directory should then look like this (notice the private key and the certificate file):
 
 ![Screenshot 2022-03-23 104133](https://user-images.githubusercontent.com/28785953/159669861-a59b141a-7e83-4275-81af-292dbb4baba1.png)
 
-3. If done correctly, the 'SSL Enabled' Checkmark in the user interface should be checked (you can click on the checkmark to see more information about the loaded certificate). If the box is not checked, wait for up to a minute, as the program only checks the certificate each minute:
+4. If done correctly, the 'SSL Enabled' Checkmark in the user interface should be checked (you can click on the checkmark to see more information about the loaded certificate). If the box is not checked, wait for up to a minute, as the program only checks the certificate each minute:
 
 ![Screenshot 2022-03-23 104528](https://user-images.githubusercontent.com/28785953/159670565-34943a9f-b3cb-4249-abc4-d2ffcf7b5b45.png)
 
-4. Re-start the web server, it should now start with SSL enabled.
-5. Access the web ui with the following address: ``https://$YOUR_IP_ADDRESS:8027``
-6. Note that from now on, the web ui is only accessible using https, so make sure to prepend ``https://`` rather than ``http://`` to the web server's address when trying to access the web ui.
+5. Re-start the web server, it should now start with SSL enabled.
+6. Access the web ui with the following address: ``https://$YOUR_IP_ADDRESS:8027``
+7. Note that from now on, the web ui is only accessible using https, so make sure to prepend ``https://`` rather than ``http://`` to the web server's address when trying to access the web ui.
 
 ## Disable SSL
 To disable SSL, simply remove ``ssl_private.pem`` and ``ssl_public.pem`` from ``$YOUR_DOCUMENTS_FOLDER/autobet``. You can also disable SSL by renaming those two files.
