@@ -1,4 +1,4 @@
-***This feature requires autobet version 1.4.0***
+***This feature requires autobet version 1.4.0 or higher***
 
 In order to be able to receive Notifications about the betting process, you'll need to:
 * [Enable SSL](SSL-Support) with a valid (trusted) certificate
