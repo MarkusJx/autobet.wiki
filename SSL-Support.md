@@ -51,7 +51,7 @@ openssl req -nodes -x509 -newkey rsa:4096 -keyout ssl_private.pem -out ssl_publi
 3. Follow steps 1-4 (choose 'Yes, my web server is not currently running on this machine' in step 4) from this guide: https://certbot.eff.org/instructions?ws=other&os=windows
 4. You may close port 80 on your router
 5. Open up ports 8027 and 8028 (TCP) on your router to access the web ui. You may need to open other ports [if you changed the port configuration](TODO).
-If you don't want to do this manually, you can also use [UPnP](TODO) to automatically open up the required ports.
+If you don't want to do this manually, you can also use [UPnP](https://github.com/MarkusJx/autobet/wiki/Opening-Ports-via-UPnP) to automatically open up the required ports.
 6. Use ``privkey.pem`` as your private key and ``cert.pem`` as your certificate file (both files are stored in ``C:\Certbot\live\$YOUR_DNS_NAME``)
 7. Continue with the instructions on how to enable SSL
 8. You should now be able to access the web ui on ``https://$YOUR_DNS_RECORD:8027``, after starting autobet's web server
