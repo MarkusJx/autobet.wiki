@@ -14,7 +14,7 @@ It will start like this:
 [23-05-2020 17:36:22] [utils.cpp:619] [DEBUG] System information:
 
 ## Debugging using the `debug:full` option
-When selecting the `debug:full` option a zip file called `autobet_debug.zip` will be stored on your Desktop. This option will also log to the console.
+When selecting the `debug:full` (or called ``Extended Debugging`` after version 1.2.0, you can find the switch in the UI) option a zip file called `autobet_debug.zip` will be stored on your Desktop. This option will also log to the console.
 ### **Important notice**
 **This zip file will include the log but also some screenshots made while placing bets. When submitting this zip file, make sure to delete or crop any screenshots containing personal data**
 
