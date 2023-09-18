@@ -1,6 +1,8 @@
 If you are not satisfied with the current betting implementation, you can define your own functions using the code editor in the UI.
 The scripts are written in javascript and will be executed in an isolated environment.
 
+**Only execute safe code, as the isolated environment can be expoloited:** [CVE-2023-37466](https://github.com/advisories/GHSA-cchq-frgv-rjh5), [CVE-2023-37903](https://github.com/advisories/GHSA-g644-9gfx-q4q4).
+
 The odds read by the program will be stored in a global variable named ``odds``, pointing to a string array, which may look like this:
 ```JSON
 ["evens", "2/1", "6/1", "9/1", "21/1", "30/1"]
